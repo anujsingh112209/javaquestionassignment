@@ -1,0 +1,2 @@
+# javaquestionassignment
+star pattern
